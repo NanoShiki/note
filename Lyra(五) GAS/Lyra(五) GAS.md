@@ -225,7 +225,7 @@ Lyra 不只通过设置Frequency提高基础频率，还在关键事件后手动
 
 Lyra对这个ASC的注释是:
 
-```python
+```cpp
 // The ability system component subobject for game-wide things (primarily gameplay cues)
 ```
 
@@ -239,7 +239,7 @@ Lyra对这个ASC的注释是:
 **Lyra 默认最主要拿它干什么**  
 最明确的用途是 **Game Phase System**。
 
-```python
+```cpp
 /**
  * 用于以嵌套方式通过游戏玩法标签（Gameplay Tags）管理Lyra游戏阶段的子系统
  * 该机制允许父阶段与子阶段同时处于激活状态，但同级阶段无法共存
@@ -291,7 +291,3 @@ class ULyraGamePhaseSubsystem : public UWorldSubsystem
 这个Subsystem其实也挺有意思的, 这篇文章就不展开了, 日后有机会分析Lyra的游戏系统会再聊聊.
 
 ---
-
-‍
-
-‍
