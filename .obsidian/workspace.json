@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lyra(五) GAS/Lyra(五) GAS.md",
+                "file": "计组/计组.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lyra(五) GAS"
+              "title": "计组"
             }
           }
         ]
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Lyra(五) GAS/Lyra(五) GAS.md",
+                "file": "计组/计组.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lyra(五) GAS 的大纲"
+              "title": "计组 的大纲"
             }
           },
           {
@@ -195,16 +195,22 @@
   },
   "active": "3473dd99b3bc51ad",
   "lastOpenFiles": [
+    "计组/计组.md",
+    "研究报告.md",
+    "计组/assets/Pasted image 20260511142545.png",
+    "计组/assets/Pasted image 20260511161849.png",
+    "计组/assets/Pasted image 20260511161823.png",
+    "计组/assets/Pasted image 20260511161331.png",
+    "计组/assets/Pasted image 20260511160211.png",
+    "计组/assets/Pasted image 20260511160127.png",
+    "计组/assets/Pasted image 20260511160014.png",
+    "Pasted image 20260511155932.png",
+    "Pasted image 20260511155824.png",
+    "计组/assets/Pasted image 20260511155828.png",
     "Lyra(五) GAS/Lyra(五) GAS.md",
+    "计组/assets",
+    "计组",
     "Lyra(五) GAS/Lyra GAS.md",
-    "Lyra(五) GAS/assets/image-20260510192353-p4qtp7x.png",
-    "Lyra(五) GAS/assets/image-20260510191647-jeu8cs0.png",
-    "Lyra(五) GAS/assets/image-20260510191416-n3fv3lb.png",
-    "Lyra(五) GAS/assets/image-20260510161804-pd5p2cv.png",
-    "Lyra(五) GAS/assets/image-20260510161446-kgiafh2.png",
-    "Lyra(五) GAS/assets/image-20260510161352-nhv9m3a.png",
-    "Lyra(五) GAS/assets/image-20260510155507-h3224aq.png",
-    "Lyra(五) GAS/assets/image-20260510154031-re4d7z8.png",
     "Lyra(五) GAS/assets",
     "Lyra(五) GAS"
   ]
